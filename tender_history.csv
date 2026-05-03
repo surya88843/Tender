@@ -1,0 +1,8 @@
+tender_name,product,match_score,risk,recommendation,created_at
+C-Arm Tender 1,C-Arm,78.0,Low,BID,2026-05-01 10:00
+MDR Tender 2,MDR,62.0,Medium,BID WITH CLARIFICATION,2026-05-01 11:00
+X-Ray Tender 3,Ultraportable,45.0,High,DO NOT BID,2026-05-01 12:00
+mi tender,C-Arm,100.0,Low,BID,2026-05-01 14:14:47
+1 test,C-Arm,68.75,Medium,BID WITH CLARIFICATION,2026-05-03 08:32:42 UTC
+1 test,C-Arm,68.75,Medium,BID WITH CLARIFICATION,2026-05-03 08:33:27 UTC
+2 test,C-Arm,68.75,Medium,BID WITH CLARIFICATION,2026-05-03 08:57:25 UTC

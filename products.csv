@@ -1,0 +1,16 @@
+product_name,category,spec_name,spec_value,importance,keywords
+C-Arm,C-Arm,Fluoroscopy,Yes,High,fluoroscopy|fluoroscopic|c arm|c-arm|surgical imaging
+C-Arm,C-Arm,Application,Orthopedic Surgery,High,orthopedic|ortho|surgery|operation theatre|ot
+C-Arm,C-Arm,Image Intensifier,9 inch,High,image intensifier|ii|9 inch|9"|c-arm imaging
+C-Arm,C-Arm,Generator Output,3.5 kW,High,generator|3.5 kw|high frequency generator|x ray generator
+C-Arm,C-Arm,Monitor,Medical Grade Monitor,Medium,monitor|medical grade monitor|display
+C-Arm,C-Arm,DICOM,Yes,Medium,dicom|image transfer|pacs
+Ultraportable,Ultraportable,Portability,Portable,High,portable|ultraportable|ultra portable|carry|lightweight
+Ultraportable,Ultraportable,Detector,Digital Detector,High,digital detector|flat panel detector|fpd|detector
+Ultraportable,Ultraportable,Battery Backup,Yes,Medium,battery|backup|rechargeable
+Ultraportable,Ultraportable,Application,X-Ray Imaging,High,x-ray|x ray|xray|radiography
+MDR,MDR,Mobile Digital Radiography,Yes,High,mobile digital radiography|mobile dr|mdr|digital radiography
+MDR,MDR,Detector,Flat Panel Detector,High,flat panel detector|fpd|digital detector|wireless detector
+MDR,MDR,Mobility,Mobile Trolley,High,mobile trolley|trolley|mobile unit|wheels
+MDR,MDR,Image Processing Software,Yes,High,image processing|software|workstation|dicom
+MDR,MDR,Application,Radiography,High,radiography|x-ray|x ray|xray

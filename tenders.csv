@@ -1,0 +1,4 @@
+tender_name,source,department,closing_date,product_hint,tender_link,status
+C-Arm Machine Tender,CPPP,Government Hospital,2026-05-20,C-Arm,https://example.com,New
+Mobile DR System Tender,GeM,Medical College,2026-05-25,MDR,https://example.com,New
+Portable X-Ray Tender,State Portal,District Hospital,2026-05-30,Ultraportable,https://example.com,New

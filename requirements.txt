@@ -3,3 +3,6 @@ pandas
 openpyxl
 pypdf
 rapidfuzz
+requests
+beautifulsoup4
+lxml
